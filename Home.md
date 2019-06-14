@@ -3,7 +3,7 @@ My project has multiple modules. I'm using PITest 1.4.0 version with classpath '
 I have pit stage after build and unit test in Jenkins. But when comes to PIT stage, it is taking long time and exited with memory error. My build slaves have enough memory and Is there anything Do I need to add?
 Please help me on this issue.
 My code is 
-> pitest {
+pitest {
             failWhenNoMutations = false
             outputFormats = ['XML', 'HTML']
             pitestVersion = "1.4"
@@ -36,4 +36,3 @@ My code is
                     ]
         }
     }
-> 
